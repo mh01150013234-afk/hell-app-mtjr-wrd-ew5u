@@ -1,23 +1,13 @@
 {
-  "appName": "متجر ورد",
-  "accent": "#E91E63",
+  "appName": "تطبيق تجربة",
+  "accent": "#7C4DFF",
   "logo": null,
   "modules": [
-    {
-      "id": "login",
-      "title": "تسجيل الدخول",
-      "icon": "🔐"
-    },
-    {
-      "id": "gallery",
-      "title": "المعرض والكاميرا",
-      "icon": "🖼️"
-    },
-    {
-      "id": "notifications",
-      "title": "إشعارات",
-      "icon": "🔔"
-    }
+    {"id": "login", "title": "تسجيل الدخول", "icon": "🔐"},
+    {"id": "chat", "title": "شات", "icon": "💬"},
+    {"id": "gallery", "title": "المعرض", "icon": "🖼️"},
+    {"id": "notifications", "title": "إشعارات", "icon": "🔔"},
+    {"id": "profile", "title": "الملف", "icon": "👤"}
   ],
   "settings": {}
 }
