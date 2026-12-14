@@ -1,0 +1,23 @@
+{
+  "appName": "متجر ورد",
+  "accent": "#E91E63",
+  "logo": null,
+  "modules": [
+    {
+      "id": "login",
+      "title": "تسجيل الدخول",
+      "icon": "🔐"
+    },
+    {
+      "id": "gallery",
+      "title": "المعرض والكاميرا",
+      "icon": "🖼️"
+    },
+    {
+      "id": "notifications",
+      "title": "إشعارات",
+      "icon": "🔔"
+    }
+  ],
+  "settings": {}
+}
